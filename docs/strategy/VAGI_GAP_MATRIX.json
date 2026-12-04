@@ -1,0 +1,59 @@
+{
+ "schema": "cain42.vagi.gap_matrix.v1",
+ "generated": "2026-11-18",
+ "owner_vision": "docs/strategy/CAIN42-VAGI-VISION.md",
+ "rule": "status is one of DEMONSTRATED_INTERNAL, PARTIAL, NOT_BUILT, BLOCKED; no status is inferred from a document",
+ "pillars": [
+  {
+   "id": "P1",
+   "pillar": "Cognitive intelligence",
+   "status": "PARTIAL",
+   "demonstrated": "E93 open procedure synthesis 369/510 in-distribution; E95 harness 0/90 to 79/90 held-out composition on constructed numeric tasks",
+   "gap": "Narrow symbolic substrate; no general objective understanding; 2 nested-composition families unsolved; no real-domain sealed test",
+   "next_experiment": "E96 sealed software-repair generalization"
+  },
+  {
+   "id": "P2",
+   "pillar": "World modeling",
+   "status": "NOT_BUILT",
+   "demonstrated": "Constructed task generators in E94; no world model, no calibrated predictor, no action-conditioned simulation",
+   "gap": "The entire pillar. E96 symbolic world model does not exist in the repository.",
+   "next_experiment": "E96 calibrated repair-outcome predictor (Brier/ECE) as a first, honest world-model proxy"
+  },
+  {
+   "id": "P3",
+   "pillar": "Collective intelligence",
+   "status": "PARTIAL",
+   "demonstrated": "E68/E72 real worker processes up to 1,000; E69 collective layers; E95 four-role governance",
+   "gap": "No measured collaboration gain at matched budget; workers execute deterministic tools; thousands of differentiated reasoning agents not demonstrated",
+   "next_experiment": "E96 matched-budget single vs specialist vs specialist+verifier on sealed tasks"
+  },
+  {
+   "id": "P4",
+   "pillar": "Continual learning",
+   "status": "PARTIAL",
+   "demonstrated": "E93 learning curves; E95 backward macro revision 9 to 9 trusted; AETHER-33 governed memory",
+   "gap": "Outcome-based revision is not causal; transfer is role-mapped and narrow; no multi-day learning",
+   "next_experiment": "E96 causal ablation of one learned procedure on a sealed task"
+  },
+  {
+   "id": "P5",
+   "pillar": "Governed autonomy",
+   "status": "PARTIAL",
+   "demonstrated": "E68-E72 grants/tickets/fencing/revocation; E95 immutable plane, 4 roles, 11/11 red-team, monotonic kill switch",
+   "gap": "MCPGate live boundary not exercised in E95; no external audit; in-process governance",
+   "next_experiment": "E96 live MCPGate authorization/enforcement request with a post-fence effect count"
+  }
+ ],
+ "public_labels": ["LIVE", "TEST", "SIMULATED", "PROPOSED"],
+ "do_not_claim": [
+  "AGI or VAGI achieved",
+  "E96 symbolic world model exists",
+  "thousands of differentiated autonomous agents doing real work",
+  "measured multi-agent collaboration gain at matched budget",
+  "independent external reproduction or third-party audit",
+  "production deployment of the E95 cognitive configuration",
+  "the VAGI suite is a public benchmark or an AGI test",
+  "a self-generated evidence bundle is independently verified"
+ ]
+}

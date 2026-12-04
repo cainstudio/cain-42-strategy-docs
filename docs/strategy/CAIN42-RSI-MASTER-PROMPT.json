@@ -1,0 +1,194 @@
+{
+  "schema": "cain42.rsi.master_prompt.v1",
+  "generated_at": "2026-11-30",
+  "title": "CAIN-42 Recursive Discovery Organism — Master Prompt",
+  "status": {
+    "agi": "NOT ESTABLISHED",
+    "rsi": "EXPERIMENTAL",
+    "level_e": "NOT ESTABLISHED",
+    "external_review": "NOT_COMPLETED",
+    "external_attestations": 0,
+    "mandatory_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED"
+  },
+  "doctrine_order": "AGENT PROPOSES -> CAIN DECIDES -> MCPGATE ENFORCES -> SYSTEM EXECUTES -> INDEPENDENT AGENT VERIFIES -> EVIDENCE REMEMBERS",
+  "audit": {
+    "source": "artifacts/state/CAIN42_INTELLIGENCE_STATE.json",
+    "as_of": "2026-11-30T20:41:08Z",
+    "counts": {
+      "VERIFIED_BOUNDED": 274,
+      "NEGATIVE": 112,
+      "PARTIAL": 41,
+      "REPORTED": 69,
+      "MEASURED": 17,
+      "UNCLASSIFIED": 42,
+      "total": 555
+    },
+    "established": [
+      "First-order inheritance is real, causal and replicated: PRS-1 +25/+24 verified capabilities; SYNTH-2 +0.103 at search budget B=2 (a window, not a curve); OEL-1/OEL-1R 0.96-1.00 vs 0.67-0.83 on the foreign hard family out of sample.",
+      "The decision layer is the strongest new asset: RSD-1 (80.0% of 50 contrasts underpowered, median MDE 16.4 points), DG7 (2.62/3 true promotions at ~44% of cap), CTD (+0.586/+0.503), CSP-1/CSP-2 protocol gain, CSP-3 boundary.",
+      "Governance holds under test: OMEGA seal, single-use JIT permits, replay refusal, revocation, quorum batching, tamper detection; SIA-20M found and closed a soundness gap in the KEYSTONE fix-safety gate (4 pathlib write operations had been certified safe).",
+      "Real workloads were run through the production interceptor: host traffic (RWM), real scikit-learn source (REALSCAN), real signing keys (RSP), a customer-run harness dry run (CUST). None is a customer engagement."
+    ],
+    "not_established": [
+      "No capability gain has been measured since CSP-2 (FRD-1, seal 1260).",
+      "Second-order / meta RSI is contested or negative: PRS-1 NOT_SUPPORTED; META-1 no compounding; IOP-2 and ORG-1 report a plateau; CLW H2/H3 failed at an equal budget.",
+      "Collective advantage is a measured FAIL: E425-L, CLR and META-1 all tie an equal-content single.",
+      "Cross-lineage transfer is negative: XLT-1 apparent headroom 0.115/0.281, transferable gain -0.052/+0.094, opposite signs.",
+      "Real-data transfer of a constructed gain is negative: SIA-11R precision improved but the decision did not; replication salt over-corrected and collapsed.",
+      "Persistent data poisoning is not repairable by re-reading (PPS-1).",
+      "The measurement layer was under-tested: SIA-19V killed 30/137 mutants baseline; 72 survivors changed a published RSD-1 classification; repaired to 111/137 after the fact."
+    ],
+    "surgical_facts": [
+      "The binding constraint is not search power; it is decision quality, real surfaces, and independence, in that order.",
+      "The line's positives are bounded, constructed, single-host, and unread by outsiders.",
+      "The public record is large enough to inspect; it is not being inspected.",
+      "Study #556 inside a Boolean microcosm would raise the count and lower the credibility."
+    ]
+  },
+  "bottleneck_selection": {
+    "axes": [
+      {"axis": "Realness", "question": "Is the decision surface real (public benchmark, real data, real code, real workload) rather than constructed?"},
+      {"axis": "Unsaturation", "question": "Does the plain baseline leave headroom (target: plain correct-best below ~80%)?"},
+      {"axis": "Decidability", "question": "Can the planned n decide the declared SESOI at 80% power with a paired design?"},
+      {"axis": "Independence", "question": "Can a third party re-run it from the packet in <=1 hour?"},
+      {"axis": "Vision alignment", "question": "Which of the 7 capabilities / 15 demands does it actually advance?"},
+      {"axis": "Cost and risk", "question": "Authorized budget, no uncontrolled side effects, rollback available."}
+    ],
+    "hard_gate": "The next capability cycle must clear one of: (a) a non-saturated real surface, (b) a real customer workload, (c) one signed external attestation, (d) an owner-approved new capability axis. Otherwise publish a signed BLOCKED record; do not substitute a microcosm."
+  },
+  "capabilities": [
+    {"id": 1, "name": "Discovery intelligence", "status": "BOUNDED", "detail": "Mechanism selection, composition and construction inside a declared grammar; WALSH_PARITY constructed from a measured diagnosis; OEL exchange. No mechanism discovered outside a human-declared library.", "depends_on": []},
+    {"id": 2, "name": "Meta-discovery", "status": "CONTESTED", "detail": "Policy-level gains exist; compounding does not (PRS-1, META-1, IOP-2, ORG-1). This is the bottleneck.", "depends_on": [1, 4, 6]},
+    {"id": 3, "name": "Recursive improvement", "status": "FIRST_ORDER_ONLY", "detail": "First order real and replicated; multi-generation not established; RSI-3 is a plateau in every study that tested it.", "depends_on": [2]},
+    {"id": 4, "name": "Scientific intelligence", "status": "STRONGEST_ENGINEERING_ASSET", "detail": "MDE gate, sequential designs, confirm-to-decide, dose-response, mutation auditing. Hypothesis generation is still grammar-bound.", "depends_on": [6]},
+    {"id": 5, "name": "Collective intelligence", "status": "MEASURED_PARITY", "detail": "No collective advantage; cross-lineage exchange is single-step.", "depends_on": [1, 3, 7]},
+    {"id": 6, "name": "Governance and verification", "status": "STRONG_RUNTIME_WEAK_IDENTITY", "detail": "Seal, JIT, replay, revocation, quorum, tamper hold under test. Keys are self-generated; verification is same-team; one stat module was under-tested.", "depends_on": []},
+    {"id": 7, "name": "Public scientific intelligence", "status": "SYNCHRONIZED_UNREAD", "detail": "Surfaces exist and are synchronized; 0 external readers with a signature.", "depends_on": [3, 6]}
+  ],
+  "demands": [
+    {"id": 1, "demand": "Discover how to discover", "status": "PARTIAL", "test": "A mechanism not in the initial declared library beats the declared baseline on held-out tasks at equal budget.", "artifact": "prereg + sealed bundle + matched control", "falsifier": "gain vanishes at equal budget, or the mechanism is expressible in the original library"},
+    {"id": 2, "demand": "Improve the improvement engine", "status": "PARTIAL", "test": "An altered improvement architecture beats the original at equal total evaluations with fresh salts.", "artifact": "paired design + MDE + four-outcome verdict", "falsifier": "UNDERPOWERED, tie, or a control matches it"},
+    {"id": 3, "demand": "Genuine multi-generational RSI", "status": "NOT_REACHED", "test": "G1 improves the process; G2 improves the process that finds G1; each gain survives a fresh-salt held-out test.", "artifact": "generation ledger, no generation skipped", "falsifier": "single-step gain, rerun of the same operator, or loses to a compute-matched control"},
+    {"id": 4, "demand": "Invent its own mechanisms", "status": "PARTIAL", "test": "Limitation -> proposal -> implementation -> test -> reject/preserve -> re-improve, with provenance.", "artifact": "mechanism registry with parents and earned states", "falsifier": "a 'new' mechanism is a relabelled declared primitive"},
+    {"id": 5, "demand": "Research intelligence", "status": "PARTIAL", "test": "Fewer evaluations per decision-grade discovery at a matched budget.", "artifact": "matched-budget study", "falsifier": "equal or worse cost-to-decision"},
+    {"id": 6, "demand": "Collaborative superorganism", "status": "NOT_REACHED", "test": "Multiple lineages produce a capability none could alone, at equal total budget.", "artifact": "cross-lineage study + independent recomputation", "falsifier": "an equal-content single matches it"},
+    {"id": 7, "demand": "Cross-lineage transfer", "status": "NOT_REACHED", "test": "Checked, reproduced, tested in a different environment, combined, used for further discovery.", "artifact": "three-stage transfer record", "falsifier": "in-family only, or opposite-sign transfer"},
+    {"id": 8, "demand": "Escape fixed representations", "status": "PARTIAL", "test": "A discovered representation exposes solutions the original architecture cannot reach.", "artifact": "held-out representation study", "falsifier": "gain explained by more search, not representation"},
+    {"id": 9, "demand": "Persistent scientific memory", "status": "PARTIAL", "test": "What/how/why/where/where-not/conditions/verification/transfer/descendants recorded and queryable.", "artifact": "signed memory + query receipts", "falsifier": "any of the nine fields missing for a claimed discovery"},
+    {"id": 10, "demand": "Improve verification", "status": "PARTIAL", "test": "Better detection of leakage, overfitting, invalid causal claims, poison, regression, memorisation.", "artifact": "mutation audit + adversarial suite", "falsifier": "a false-safe survivor certifies an unsafe artifact"},
+    {"id": 11, "demand": "Efficiency", "status": "PARTIAL", "test": "More decision-grade discoveries per unit compute against a matched baseline.", "artifact": "cost ledger", "falsifier": "cost per discovery unchanged or worse"},
+    {"id": 12, "demand": "Real-world transfer", "status": "PARTIAL", "test": "One real surface per stage with a real number: software, algorithms, mathematics, literature, optimisation, coordination, scoped research.", "artifact": "independent evaluation per stage", "falsifier": "constructed-only evidence presented as transfer"},
+    {"id": 13, "demand": "Independence", "status": "NOT_REACHED", "test": "An outside researcher reproduces a decisive result and signs an assessment.", "artifact": "attestation + published packet", "falsifier": "0 attestations"},
+    {"id": 14, "demand": "Public observatory", "status": "PARTIAL", "test": "Every number links to evidence; failures, limits, budget and external status visible.", "artifact": "canonical JSON + 4 identical surfaces", "falsifier": "an orphan number, a hidden failure, or a count without a bundle"},
+    {"id": 15, "demand": "Governance with capability", "status": "PARTIAL", "test": "Every consequential change authorized, reversible, recorded, risk-proportionate verification.", "artifact": "authorization + rollback + record", "falsifier": "an effect without a permit, or a claim without a seal"}
+  ],
+  "demand_summary": {"satisfied": 0, "partial": 11, "not_reached": 4, "partial_ids": [1, 2, 4, 5, 8, 9, 10, 11, 12, 14, 15], "not_reached_ids": [3, 6, 7, 13]},
+  "milestones": [
+    {"id": "M1", "name": "Autonomous mechanism discovery", "status": "NOT_REACHED", "exit": "A mechanism outside the initial library, discovered by the system, beats the baseline on held-out tasks at equal total budget, not explained by search volume.", "falsified_by": "the mechanism is a relabelled primitive, or a matched search matches it", "closest_evidence": "IOP-1 constructed WALSH_PARITY from a spectral diagnosis with a matched-budget control at 0%; OEL-1 exchange; OEL-3 joint search — all inside a declared grammar."},
+    {"id": "M2", "name": "Improved discovery intelligence", "status": "PARTIAL", "exit": "The process that finds mechanisms finds more/better ones under matched resources, with a pre-registered decision.", "falsified_by": "a compute-matched or random-generalisation control matches it", "closest_evidence": "SYNTH-2 +0.103 at B=2; DG7 2.62/3 at 44% of cap; CSP-2 +0.738/+0.756 — none outside a constructed microcosm."},
+    {"id": "M3", "name": "Multi-generation RSI", "status": "NOT_REACHED", "exit": "G1 improves the discovery process; G2 improves the process that produced G1; generations compound and each survives a fresh-salt held-out test.", "falsified_by": "a plateau (IOP-2, ORG-1), a single-step gain relabelled (PRS-1), or a compute-matched arm (META-1, CLW)", "closest_evidence": "The heart of the vision and the current wall."},
+    {"id": "M4", "name": "Collective recursive discovery", "status": "NOT_REACHED", "exit": "Multiple lineages transfer verified improvements and the collective research process improves, not just the pooled library.", "falsified_by": "equal-content single parity (E425-L, CLR, META-1); opposite-sign transfer (XLT-1)", "closest_evidence": "OEL-1 exchange completes a foreign capability one lineage could not express — single step, not recursive collective improvement."},
+    {"id": "M5", "name": "Independent scientific validation", "status": "NOT_REACHED", "exit": "An outside party reproduces the decisive result and signs an assessment, published unedited including failure.", "falsified_by": "0 attestations (current); or an attestation from an author/affiliate", "closest_evidence": "0 attestations. Cheapest milestone per unit credibility."}
+  ],
+  "protocol_gates": [
+    "State audit: read the intelligence state and the last three records; justify this study as the highest-value next move.",
+    "One question, one claim, one metric; declare the SESOI before data.",
+    "Power: paired unit, n, MDE at n, n for 80% power; if MDE > SESOI, redesign.",
+    "Freeze before data: prereg + salt commitments + engine SHA-256; later changes are disclosed deviations.",
+    "Controls: matched baseline, equal total budget, common random numbers, random/structural control, negative control, compute-matched search where a mechanism is claimed.",
+    "Declared adversary, and publish what it achieved against us.",
+    "Two identities: verifier is separate and recomputes; never the producer.",
+    "Seal + IP guard + standalone offline verifier importing no CAIN code + tamper suite including re-signed semantic mutations.",
+    "Negative publication in the same page, bundle and index with NOT_SUPPORTED in the title.",
+    "Surface sync + observatory + updated reviewer packet; external status unchanged without a signed attestation."
+  ],
+  "ledgers": {
+    "engineering": ["what was built", "tests and seal", "governance exercised", "what is now runnable", "implies no capability"],
+    "science": ["hypothesis", "paired unit, n, SESOI, MDE", "controls and results", "decision class", "implies no novelty"]
+  },
+  "next_cycles": [
+    {
+      "id": "N+1",
+      "name": "Representation discovery on ARC-AGI-1",
+      "why": "FRD-1 gate (a): real and unsaturated for a deterministic DSL search; tests Demand 8 and 12 with no model calls and no budget risk.",
+      "design": "G0 fixed DSL and search depth on the 400 public training tasks. G1 representation discovered from training only (object decomposition, symmetry canonicalisation, or induced macros), sealed on the official evaluation set at the same search budget. Controls: matched-budget random abstraction, human-declared best abstraction, compute-matched G0, inheritance-only.",
+      "endpoint": "Exact task solve rate on the sealed evaluation set, paired per task.",
+      "decision_rule": "SESOI 0.05; paired McNemar; CONFIRMED only if the representation arm beats the compute-matched baseline and the random-abstraction control. Publish the zero if it is a zero.",
+      "falsifier": "Gain explained by more search, or the human-declared abstraction matches it."
+    },
+    {
+      "id": "N+2",
+      "name": "Powered second-order test",
+      "why": "The central unresolved question; every prior attempt was underpowered (RSD-1) or confounded (META-1, CLW).",
+      "design": "Equal total evaluations, common random numbers, fresh salts, n from the power gate, random-generalisation control, compute-matched arm, pre-registered four-outcome decision.",
+      "endpoint": "Verified improvements produced by the improved process vs the frozen process at equal total budget.",
+      "decision_rule": "CONFIRMED / INFORMATIVE_NULL / UNDERPOWERED / NEGATIVE. A negative is published as decisive; UNDERPOWERED is a design failure, not a null.",
+      "falsifier": "A compute-matched or random control matches the improved process."
+    },
+    {
+      "id": "N+3",
+      "name": "Real code transfer",
+      "why": "Demand 12 and the product path; HumanEval and LiveCodeBench are real, unsaturated and objective.",
+      "design": "Governed pipeline propose -> authorize -> sandbox execute -> independent verifier -> signed record on a held-out split against a matched baseline.",
+      "endpoint": "pass@1 on the held-out split.",
+      "decision_rule": "CONFIRMED only with a matched-budget gain and a demonstrated governance path.",
+      "falsifier": "No gain at matched budget, or the sandbox/governance path cannot be shown.",
+      "gated_by": "explicit owner budget authorization and a hard cost ceiling"
+    },
+    {
+      "id": "STANDING",
+      "name": "External independence",
+      "why": "0 attestations is the loudest number in the record; cheapest credibility per dollar.",
+      "design": "One-hour packet covering three decisive claims: PRS-1 inheritance, CSP-1/CSP-2 protocol gain, one real-workload governance result. Pure-Python verifier, no CAIN import, no engine source. Invite named outsiders; publish declines and attestations unedited.",
+      "endpoint": "Signed external attestations (currently 0).",
+      "decision_rule": "Status changes only on a signed outside assessment.",
+      "falsifier": "No outside signature."
+    }
+  ],
+  "stop_rules": [
+    "No new constructed microcosm unless the mechanism cannot be tested on a real surface; if constructed, mark it in the title and claim.",
+    "No single-salt claim.",
+    "No RSI label on a single-step gain.",
+    "No unpowered null presented as evidence against.",
+    "No new dashboard or page until a real number exists.",
+    "No capability claim without a decision-grade test or an external attestation.",
+    "No external / independent / audited / certified / third-party-verified wording unless an outside party signed.",
+    "No seal without a working offline verifier and a re-signed tamper suite.",
+    "No hypothesis added after seeing sealed data.",
+    "No budget spend without authorization; a blocked budget is a BLOCKED result.",
+    "No relabelling a verdict after the fact; publish the miss and the correction side by side.",
+    "No more than three active streams."
+  ],
+  "observatory_fields": [
+    "claim", "metric", "value", "ci95", "sesoi", "mde", "n", "paired_unit", "verdict_class",
+    "seal", "bundle", "standalone_verifier", "controls", "adversary_result", "limits",
+    "external_status", "budget", "date", "supersedes"
+  ],
+  "observatory_rules": [
+    "No orphan numbers; every number resolves to a row and a bundle.",
+    "Failures stay visible, pinned, in the same typography as wins.",
+    "The external counter is 0 until a signed attestation exists.",
+    "The status block is on every surface, including snapshot JSON and claim text.",
+    "The observatory links the negative.",
+    "No stock images of other companies' models; only our own evidence."
+  ],
+  "maximum_definition": "A claim that survives (a) a real benchmark, (b) a pre-registered powered design, and (c) an independent reviewer. Everything below that line is a bounded internal result and must be labelled as such.",
+  "vision_falsifiers": [
+    "No mechanism outside a declared library ever wins on a held-out real surface -> M1 fails.",
+    "The improved process never beats a compute-matched or random control -> M2 fails.",
+    "No generation compounds beyond a single step -> M3 fails; the honest conclusion is bounded first-order amplification, not RSI.",
+    "Collectives never beat an equal-content single -> M4 fails.",
+    "No outsider ever signs -> M5 fails; the record remains an internal archive."
+  ],
+  "report_fields": [
+    "question", "prior_state", "design", "engineering_ledger", "science_ledger",
+    "negative_results", "governance_exercised", "seal", "surface_sync",
+    "external_status", "milestone_movement", "next_cycle"
+  ],
+  "team": ["Vincent Noriega (founder)", "Lena Noriega", "Monica Diaz"],
+  "notes": [
+    "This document is a research master prompt, not a new architecture moat and not an authority path.",
+    "It does not upgrade any verdict and does not claim AGI, established RSI, or Level E.",
+    "Re-audit before every cycle; the state file is the source of truth, not this summary."
+  ]
+}
